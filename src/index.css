@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-primary: 15 23 42;      /* slate-900 */
+  --color-accent: 34 197 94;      /* emerald-500 (WhatsApp-like) */
+  --color-background: 250 250 250;
+  --color-foreground: 15 23 42;
+  --color-muted: 100 116 139;     /* slate-500 */
+  --color-card: 255 255 255;
+  --color-border: 226 232 240;    /* slate-200 */
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-background text-foreground;
+}
+
+.container-section {
+  @apply container mx-auto py-16 md:py-20;
+}
+
+.btn {
+  @apply inline-flex items-center justify-center px-5 py-3 rounded-md font-semibold transition-colors;
+}
+.btn-primary {
+  @apply bg-accent text-white hover:opacity-90;
+}
+.btn-secondary {
+  @apply bg-primary text-white hover:opacity-90;
+}
+.card {
+  @apply bg-card border border-border rounded-xl shadow-soft;
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(8px);
+  transition: opacity 600ms ease-out, transform 600ms ease-out;
+}
+.reveal-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+

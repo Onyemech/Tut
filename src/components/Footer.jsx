@@ -26,9 +26,18 @@ export default function Footer({ links, socials, copyright }) {
         </div>
       </div>
       <div className="border-t border-border">
-        <div className="container py-6 text-xs text-muted">{copyright}</div>
+        <div className="container py-6 text-xs text-muted flex flex-col md:flex-row md:items-center md:justify-between gap-2">
+          <div>{copyright}</div>
+          <a
+            href="https://calebo.vercel.app"
+            target="_blank"
+            rel="noreferrer"
+            className="text-muted hover:text-foreground underline decoration-transparent hover:decoration-current"
+          >
+            Made by Caleb
+          </a>
+        </div>
       </div>
     </footer>
   )
 }
-
